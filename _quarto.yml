@@ -35,6 +35,8 @@ website:
       #   href: blog/index.qmd
       - text: "CV"
         href: CV_Yoann_Pull.pdf
+      - text: "Contact"
+        href: contact/index.qmd
 
   page-footer:
     left: "&copy; 2026 Yoann Pull"
@@ -50,7 +52,9 @@ website:
 
 format:
   html:
-    theme: cosmo
+    theme:
+      light: cosmo
+      dark: darkly
     css: styles.css
     toc: false
     link-external-newwindow: true

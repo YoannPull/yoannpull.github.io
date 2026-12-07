@@ -9,7 +9,7 @@ I am a PhD candidate in Economics at the [Laboratoire d'Économie d'Orléans (LE
 
 I am spending fall 2026 as a visiting student researcher in the [Department of Statistics at Stanford University](https://statistics.stanford.edu/), hosted by [Aaditya Ramdas](https://web.stanford.edu/~aramdas/), working on sequential and anytime-valid inference.
 
-[Research interests: financial econometrics · credit risk · model validation · stress testing · Bayesian inference · sequential and anytime-valid inference · e-values]{.meta}
+[Research interests: financial econometrics · credit risk · model validation · stress testing · sequential and anytime-valid inference · e-values]{.meta}
 
 ::: {.hsec}
 <p class="label">Outside research</p>

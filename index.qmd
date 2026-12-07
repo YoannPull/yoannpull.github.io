@@ -9,7 +9,7 @@ page-layout: article
 ![](Yoann_Pull.jpg){.photo fig-alt="Yoann Pull"}
 
 ::: {.id-text}
-<h1 class="home-name">Yoann Pull</h1>
+<div class="home-name" role="heading" aria-level="1">Yoann Pull</div>
 <p class="role">PhD candidate in Economics, University of Orléans</p>
 :::
 :::
