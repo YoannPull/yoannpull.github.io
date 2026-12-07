@@ -94,9 +94,24 @@ em { font-style: italic; }
 body.quarto-dark .navbar-toggler-icon { filter: invert(1); }
 
 /* Light / dark switch (Quarto's built-in toggle) */
-.quarto-color-scheme-toggle,
-.quarto-color-scheme-toggle .bi { color: var(--muted) !important; font-size: 16px; }
-.quarto-color-scheme-toggle:hover .bi { color: var(--ink) !important; }
+/* Quarto's default icon has a fixed dark color, invisible on the dark page.
+   Replace it with a moon (switch to dark) / sun (switch to light) that follows the theme. */
+#quarto-header .navbar .quarto-color-scheme-toggle .bi::before {
+  background-image: none !important;
+  font-family: "bootstrap-icons" !important;
+  content: "\f497";            /* moon */
+  width: auto;
+  height: auto;
+  font-size: 16px;
+  line-height: 1;
+  vertical-align: -2px;
+  color: var(--muted);
+}
+#quarto-header .navbar .quarto-color-scheme-toggle.alternate .bi::before {
+  content: "\f5a2";            /* sun */
+}
+#quarto-header .navbar .quarto-color-scheme-toggle:hover .bi::before { color: var(--ink); }
+#quarto-header .navbar .quarto-color-scheme-toggle:hover { text-decoration: none; }
 @media (max-width: 991.98px) {
   .navbar .quarto-navbar-tools { order: 2; margin-left: 0; margin-right: 10px; }
 }
