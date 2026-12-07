@@ -1,10 +1,6 @@
 ---
 title: "Contact"
 page-layout: article
-format:
-  html:
-    css: ../styles.css
-    link-external-newwindow: true
 ---
 
 If you'd like to reach out about research, collaborations, or supervision, feel free to email me or connect on LinkedIn or GitHub.

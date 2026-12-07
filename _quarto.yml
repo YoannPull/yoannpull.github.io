@@ -1,54 +1,57 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - CV_Yoann_Pull.pdf
 
 website:
   title: "Yoann Pull"
-  description: "PhD Candidate in Economics — financial econometrics, credit risk, sequential inference."
-  favicon: Yoann_Pull.jpg
+  description: "PhD candidate in Economics — financial econometrics, credit risk, statistical inference."
+  favicon: favicon.png
+  search: false
   cookie-consent:
     type: express
     style: simple
-    palette: dark
+    palette: light
   google-analytics:
     tracking-id: "G-E926BBNSKR"
     anonymize-ip: true
 
   navbar:
-    background: "transparent"
-    foreground: "black"
-    pinned: true
+    background: "#fcfbf8"
+    foreground: "#1d1c1a"
+    pinned: false
     right:
-      - text: "Home"
-        href: index.qmd
+      - text: "About"
+        href: about/index.qmd
       - text: "Research"
         href: research/index.qmd
       - text: "Teaching"
         href: teaching/index.qmd
       - text: "Talks"
         href: talks/index.qmd
-      - text: "Contact"
-        href: contact/index.qmd
+      # Uncomment when the first post is published:
+      # - text: "Blog"
+      #   href: blog/index.qmd
+      - text: "CV"
+        href: CV_Yoann_Pull.pdf
 
   page-footer:
-    background: "transparent"
-    foreground: "black"
     left: "&copy; 2026 Yoann Pull"
     right:
-      - icon: linkedin
-        href: https://www.linkedin.com/in/yoann-pull/
-        aria-label: LinkedIn
-      - icon: github
+      - text: "Scholar"
+        href: https://scholar.google.com/citations?user=lmJQgZsAAAAJ&hl=en
+      - text: "GitHub"
         href: https://github.com/YoannPull
-        aria-label: GitHub
-      - icon: envelope
+      - text: "LinkedIn"
+        href: https://www.linkedin.com/in/yoann-pull/
+      - text: "Contact"
         href: contact/index.qmd
-        aria-label: Contact
 
 format:
   html:
     theme: cosmo
     css: styles.css
     toc: false
-    include-in-header: gtm_code_head.html
-    include-before-body: gtm_code_body.html
+    link-external-newwindow: true
+    anchor-sections: false

@@ -1,0 +1,22 @@
+---
+title: "About"
+page-layout: article
+---
+
+My research lies at the intersection of financial econometrics and statistical inference. On the applied side, I work on the validation, monitoring, and stress testing of credit-risk models, often in settings where defaults are rare and evidence accumulates slowly, and on how emerging risks such as geopolitical and climate-related shocks propagate to credit portfolios. On the methodological side, I am interested in hypothesis testing and sequential inference, including e-values, test martingales, and anytime-valid methods.
+
+I am a PhD candidate in Economics at the [Laboratoire d'Économie d'Orléans (LEO)](https://www.leo-univ-orleans.fr/en/), University of Orléans, supervised by [Christophe Hurlin](https://sites.google.com/view/christophe-hurlin/home). Through the French CIFRE programme, I am also a research scientist at [Square Management](https://www.square-management.com/), where I work with [STORM](https://squaremanagement-storm.com/en/), a quantitative research collective focused on credit, climate, and macro-financial risk.
+
+I am spending fall 2026 as a visiting student researcher in the [Department of Statistics at Stanford University](https://statistics.stanford.edu/), hosted by [Aaditya Ramdas](https://web.stanford.edu/~aramdas/), working on sequential and anytime-valid inference.
+
+[Research interests: financial econometrics · credit risk · model validation · stress testing · Bayesian inference · sequential and anytime-valid inference · e-values]{.meta}
+
+::: {.hsec}
+<p class="label">Outside research</p>
+
+I like a lot of sports and am always happy to try new ones. Running, especially on mountain trails, and strength training are the ones I keep coming back to.
+
+I grew up in Tahiti, and it is still the place I feel most attached to. Since then I have lived in mainland France, and I travel whenever I can.
+
+I also enjoy reading, usually well outside economics.
+:::

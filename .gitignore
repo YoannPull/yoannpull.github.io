@@ -6,3 +6,21 @@
 /.quarto/
 
 **/*.quarto_ipynb
+
+# OS / editor
+.DS_Store
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.out
+*.toc
+
+# unused assets
+Yoann_Pull_suit.jpg
+
+# local design mockups
+_preview/
