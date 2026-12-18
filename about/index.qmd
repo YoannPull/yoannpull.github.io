@@ -4,7 +4,7 @@ description-meta: "Yoann Pull’s background in mathematics and econometrics, do
 page-layout: article
 ---
 
-I am a PhD candidate in Economics at the [Laboratoire d'Économie d'Orléans (LEO)](https://www.leo-univ-orleans.fr/en/), University of Orléans, supervised by [Christophe Hurlin](https://sites.google.com/view/christophe-hurlin/home). Before starting my PhD, I studied pure mathematics and then applied mathematics and statistics at the University of Bordeaux.
+I am a PhD candidate in Economics at the [Laboratoire d'Économie d'Orléans (LEO)](https://www.leo-univ-orleans.fr/en/), University of Orléans. My thesis, *Essays in Statistical Inference and Credit Risk*, is supervised by [Christophe Hurlin](https://sites.google.com/view/christophe-hurlin/home). Before starting my PhD, I studied pure mathematics and then applied mathematics and statistics at the University of Bordeaux.
 
 Through the French CIFRE programme, I am also a research scientist at [Square Management](https://www.square-management.com/). At Square Research Center, I work with [STORM](https://squaremanagement-storm.com/en/), a quantitative research collective focused on credit, climate and macro-financial risk.
 
