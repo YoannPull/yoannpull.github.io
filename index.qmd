@@ -1,80 +1,75 @@
 ---
-pagetitle: "Yoann Pull"
+pagetitle: "Statistical inference and financial econometrics"
+description-meta: "Yoann Pull studies sequential inference, hypothesis testing and financial risk at the University of Orléans and Square Management."
 page-layout: article
 ---
 
 ::: {.home}
 
 ::: {.id}
-![](Yoann_Pull.jpg){.photo fig-alt="Yoann Pull"}
+![](Yoann_Pull.jpg){.photo fig-alt="Yoann Pull" width="140" height="140"}
 
-::: {.id-text}
-<div class="home-name" role="heading" aria-level="1">Yoann Pull</div>
+<header class="quarto-title-block id-text">
+<h1 class="home-name">Yoann Pull</h1>
 <p class="role">PhD candidate in Economics, University of Orléans</p>
+</header>
 :::
-:::
 
-My research lies at the intersection of financial econometrics and statistical inference. On the applied side, I work on the validation, monitoring, and stress testing of credit-risk models, often in settings where defaults are rare and evidence accumulates slowly. On the methodological side, I am interested in hypothesis testing and sequential inference, including e-values and anytime-valid methods.
+My research lies at the intersection of mathematical statistics and financial econometrics. I study [sequential hypothesis testing](research/index.qmd#e-calibration), particularly when outcomes are observed with a delay. My interests include anytime-valid inference, e-values, e-processes and universal inference.
 
-I am a PhD candidate at the [Laboratoire d'Économie d'Orléans](https://www.leo-univ-orleans.fr/en/), supervised by [Christophe Hurlin](https://sites.google.com/view/christophe-hurlin/home), and a research scientist at [Square Management](https://www.square-management.com/). This fall I am a visiting student researcher in the [Department of Statistics at Stanford](https://statistics.stanford.edu/), hosted by [Aaditya Ramdas](https://web.stanford.edu/~aramdas/).
+In financial risk management, I study how to assess default probabilities when few defaults are observed and how geopolitical shocks affect the distribution of credit risk.
 
-I enjoy discussing ideas well beyond my own field, so feel free to reach out, whether about research, a possible collaboration, or just an interesting question.
+I am a PhD candidate at the [Laboratoire d'Économie d'Orléans](https://www.leo-univ-orleans.fr/en/), supervised by [Christophe Hurlin](https://sites.google.com/view/christophe-hurlin/home), and a research scientist at [Square Management](https://www.square-management.com/). In fall 2026, I visited the [Department of Statistics at Stanford University](https://profiles.stanford.edu/yoann-pull) as a Visiting Student Researcher, hosted by [Aaditya Ramdas](https://web.stanford.edu/~aramdas/).
 
 ::: {.links}
-[CV](CV_Yoann_Pull.pdf) [Google Scholar](https://scholar.google.com/citations?user=lmJQgZsAAAAJ&hl=en) [GitHub](https://github.com/YoannPull) [LinkedIn](https://www.linkedin.com/in/yoann-pull/) [Email](contact/index.qmd)
+[CV](CV_Yoann_Pull.pdf) [Google Scholar](https://scholar.google.com/citations?user=lmJQgZsAAAAJ&hl=en) [ORCID](https://orcid.org/0009-0003-4066-5066) [GitHub](https://github.com/YoannPull) [LinkedIn](https://www.linkedin.com/in/yoann-pull/) [Email](contact/index.qmd)
 :::
 
 ::: {.hsec}
-<p class="label">Selected research</p>
+<h2 class="label">Selected research</h2>
 
 ::: {.paper}
-[[A Bayesian Approach to Probability of Default Model Calibration: Theoretical and Empirical Insights on the Jeffreys Test](https://doi.org/10.1016/j.ejor.2026.05.008)]{.ptitle}
+<h3 class="ptitle"><a href="research/jeffreys-test/">A Bayesian approach to probability default model calibration: Theoretical and empirical insights on the Jeffreys test</a></h3>
 
-When can the supervisors' standard calibration test be trusted, especially with few or no defaults?
+How informative is a calibration test when a portfolio records few or no defaults? We study the coverage of Jeffreys intervals in small samples and illustrate the test with corporate ratings and US mortgages.
 
-[with Christophe Hurlin · *European Journal of Operational Research*, 2026]{.meta}
+[With Christophe Hurlin · [*European Journal of Operational Research*](https://doi.org/10.1016/j.ejor.2026.05.008) · Online 2026, issue 2027]{.meta}
 :::
 
 ::: {.paper}
-[[Generalized Impulse Responses of Portfolio Default Probabilities](https://arxiv.org/abs/2608.04469)]{.ptitle}
+<h3 class="ptitle"><a href="research/portfolio-impulse-responses/">Generalized Impulse Responses of Portfolio Default Probabilities</a></h3>
 
-How much do geopolitical shocks move a portfolio's default risk, on average and in the tail?
+How does a shock affect the upper tail of default risk? For a class of Gaussian probit models, we derive closed-form responses of the mean, quantiles and expected shortfall.
 
-[with Flament, Hurlin and Lajaunie · Revise and resubmit, *Journal of Applied Econometrics*]{.meta}
+[With Guillaume Flament, Christophe Hurlin and Quentin Lajaunie · [Working paper](https://arxiv.org/abs/2608.04469) · Revise and resubmit, *Journal of Applied Econometrics*]{.meta}
 :::
 
 [All research →](research/index.qmd){.all}
 :::
 
 ::: {.hsec .news}
-<p class="label">News</p>
+<h2 class="label">News</h2>
 
 ::: {.news-list}
 ::: {.item}
-[Oct 2026]{.d} [Invited to present our work on [reverse stress testing of geopolitical risk](https://arxiv.org/abs/2601.03983) at the ESRB Annual Stress Test Workshop, hosted by the National Bank of Poland in Kraków.]{.t}
+[Oct 2026]{.d} [Invited to present our work on [reverse stress testing of geopolitical risk](research/reverse-stress-testing/index.qmd) at the ESRB Annual Stress Test Workshop, hosted by the National Bank of Poland in Kraków.]{.t}
 :::
 ::: {.item}
 [Sep 2026]{.d} [Started a research visit at the Department of Statistics, Stanford University, hosted by Aaditya Ramdas.]{.t}
 :::
 ::: {.item}
-[Jun 2026]{.d} [Presented at the 18th Annual SoFiE Conference, University of Macau.]{.t}
+[Jun 2026]{.d} [Presented at the [18th Annual SoFiE Conference](talks/index.qmd#sofie-2026), University of Macau.]{.t}
 :::
 ::: {.item}
-[May 2026]{.d} [Our paper on Bayesian probability-of-default calibration appeared in the *European Journal of Operational Research*.]{.t}
+[May 2026]{.d} [Our paper on [Bayesian probability-of-default calibration](research/jeffreys-test/index.qmd) appeared online in the *European Journal of Operational Research*.]{.t}
 :::
 ::: {.item}
-[Mar 2026]{.d} [Presented at the 19th Financial Risks International Forum, Institut Louis Bachelier, Paris.]{.t}
+[Mar 2026]{.d} [Presented at the [19th Financial Risks International Forum](talks/index.qmd#frif-2026), Institut Louis Bachelier, Paris.]{.t}
 :::
 ::: {.item}
 [Nov 2025]{.d} [Research seminar at the Laboratoire d'Économie d'Orléans.]{.t}
 :::
 :::
 :::
-
-<!-- Uncomment when the first post is published (see blog/ setup notes)
-::: {.hsec}
-<p class="label">Writing</p>
-:::
--->
 
 :::

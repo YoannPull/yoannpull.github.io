@@ -1,0 +1,40 @@
+---
+title: "Reverse Stress Testing Geopolitical Risk in Corporate Credit Portfolios: A Formal and Operational Framework"
+description-meta: "Christophe Hurlin, Quentin Lajaunie and Yoann Pull identify plausible geopolitical and macroeconomic shocks that bring a bank to its capital threshold."
+keywords: "reverse stress testing, geopolitical risk, credit portfolios, capital adequacy"
+google-scholar: true
+citation:
+  type: manuscript
+  id: hurlinEtAl2026reverse
+  issued: "2026-01-07"
+  url: https://arxiv.org/abs/2601.03983
+  author: ["Christophe Hurlin", "Quentin Lajaunie", "Yoann Pull"]
+page-layout: article
+body-classes: paper-page
+template-partials: [../../_templates/title-block.html]
+---
+
+::: {.paper-byline}
+<p class="paper-authors">Christophe Hurlin, Quentin Lajaunie and Yoann Pull</p>
+<p class="paper-status">Working paper · Submitted to arXiv 7 January 2026 · Revised on SSRN 22 January 2026</p>
+:::
+
+::: {.paper-links .links}
+[arXiv](https://arxiv.org/abs/2601.03983) [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6029316)
+:::
+
+<p class="paper-question">Which combination of geopolitical and macroeconomic shocks could most plausibly bring a bank’s capital ratio down to a given threshold?</p>
+
+## Abstract {#abstract}
+
+We study reverse stress testing for a bank with a corporate loan portfolio. For each scenario, we model how changes in default probabilities and losses given default affect portfolio losses. We then compute the bank’s Common Equity Tier 1 (CET1) ratio, allowing both capital and risk-weighted assets to change under stress.
+
+Among scenarios in which geopolitical conditions deteriorate and the CET1 ratio falls to or below a specified threshold, we seek the one with the highest density under a reference distribution. For jointly Gaussian shocks centered on the baseline, this amounts to minimizing the Mahalanobis distance from the baseline. We also characterize other scenarios that are nearly as plausible. These can involve quite different shocks even when they breach the same capital threshold. Comparing them shows how sensitive the interpretation of the stress test is to the choice of a single scenario.
+
+[**Keywords** · {{< meta keywords >}}]{.paper-keywords}
+
+## Related research {#related-research}
+
+[Generalized impulse responses of portfolio default probabilities](../portfolio-impulse-responses/index.qmd)
+
+[All research](../index.qmd)

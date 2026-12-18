@@ -1,27 +1,29 @@
 ---
 title: "Teaching"
+description-meta: "Yoann Pull’s graduate courses in statistical learning and financial risk management, lecture notes and slides, and forthcoming courses in sequential inference and deep learning."
 page-layout: article
 ---
 
-I teach graduate-level courses on statistical learning, econometrics, and financial risk management. Materials are linked where available.
+I teach graduate courses in statistical learning and financial risk management. My forthcoming courses cover sequential inference at the University of Bordeaux and deep learning for time series at Paris Dauphine University – PSL.
 
 ## Courses
 
 ::: {.entry}
 <span class="year">2025 – present</span>
-<span class="title">Machine Learning: Support Vector Machines</span>
+<h3 class="title">Machine Learning: Support Vector Machines</h3>
 <div><span class="venue">M.Sc. in Econometrics and Applied Statistics (ESA), University of Orléans — Lecturer</span></div>
 <span class="meta">Classification and regression, primal and dual formulations, soft-margin SVM, kernel methods, and practical applications in Python.</span>
 <div class="links">
   <a href="courses/SVM_Course_en.pdf" target="_blank" rel="noopener">Notes (EN)</a>
   <a href="courses/SVM_Course_fr.pdf" target="_blank" rel="noopener">Notes (FR)</a>
+  <a href="https://hal.science/hal-05331339v1" target="_blank" rel="noopener">HAL</a>
   <a href="slides/Support_Vector_Machines.pdf" target="_blank" rel="noopener">Slides</a>
 </div>
 :::
 
 ::: {.entry}
 <span class="year">2025 – present</span>
-<span class="title">Interpretable Machine Learning</span>
+<h3 class="title">Interpretable Machine Learning</h3>
 <div><span class="venue">M.Sc. in Econometrics and Applied Statistics (ESA), University of Orléans — Lecturer</span></div>
 <span class="meta">Model interpretability and explainability, model-agnostic methods, partial dependence plots, ICE, ALE, surrogate models, LIME, and Shapley values (SHAP).</span>
 <div class="links">
@@ -31,21 +33,21 @@ I teach graduate-level courses on statistical learning, econometrics, and financ
 
 ::: {.entry}
 <span class="year">2024 – present</span>
-<span class="title">Climate Risk and Financial Risk Management</span>
+<h3 class="title">Climate Risk and Financial Risk Management</h3>
 <div><span class="venue">ENSAI and University of Bordeaux — Lecturer</span></div>
 <span class="meta">Transmission channels from physical and transition climate risk to credit, market, and underwriting risk; implications for banking and insurance risk management and for regulatory climate stress-testing exercises.</span>
 :::
 
 ::: {.entry}
 <span class="year">2027 <span class="badge-soft">Forthcoming</span></span>
-<span class="title">Deep Learning for Time Series</span>
+<h3 class="title">Deep Learning for Time Series</h3>
 <div><span class="venue">M.Sc. in Financial Engineering, Paris Dauphine University – PSL — Lecturer</span></div>
 <span class="meta">Deep learning for time-series modelling and forecasting: recurrent and convolutional architectures, modern sequence models, attention-based methods, transformers, and recent implementations such as Kolmogorov–Arnold Networks.</span>
 :::
 
 ::: {.entry}
-<span class="year">2027 <span class="badge-soft">Forthcoming</span></span>
-<span class="title">Regularization Methods</span>
+<span class="year">2026–27 <span class="badge-soft">Forthcoming</span></span>
+<h3 class="title">Sequential Inference</h3>
 <div><span class="venue">M.Sc. in Applied Mathematics and Statistics (Financial Engineering), University of Bordeaux — Lecturer</span></div>
-<span class="meta">Penalized regression, Ridge, Lasso, Elastic Net, model selection, sparsity and shrinkage, the bias–variance trade-off, and practical implementation.</span>
+<span class="meta">Sequential hypothesis testing, anytime-valid inference and the detection of distribution shifts.</span>
 :::

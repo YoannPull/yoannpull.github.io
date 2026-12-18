@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Research by Yoann Pull on sequential inference, Bayesian calibration of default probabilities, portfolio impulse responses and reverse stress testing.">
 
 <title>Research – Yoann Pull</title>
 <style>
@@ -17,7 +18,7 @@ div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
   width: 0.8em;
-  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */
   vertical-align: middle;
 }
 </style>
@@ -83,11 +84,17 @@ cookieconsent.run({
 "language":"en"
   });
 });
-</script> 
-  
+</script>
+
 
 
 <link rel="stylesheet" href="../styles.css">
+<meta property="og:title" content="Research – Yoann Pull">
+<meta property="og:site_name" content="Yoann Pull">
+<link rel="canonical" href="https://yoannpull.github.io/research/">
+<meta property="og:description" content="Research by Yoann Pull on sequential inference, Bayesian calibration of default probabilities, portfolio impulse responses and reverse stress testing.">
+<meta property="og:url" content="https://yoannpull.github.io/research/">
+<meta property="og:type" content="website">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -259,7 +266,7 @@ cookieconsent.run({
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="../index.html">
+    <a class="navbar-brand" href="../">
     <span class="navbar-title">Yoann Pull</span>
     </a>
   </div>
@@ -269,33 +276,33 @@ cookieconsent.run({
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../about/index.html"> 
+    <a class="nav-link" href="../about/">
 <span class="menu-text">About</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link active" href="../research/index.html" aria-current="page"> 
+    <a class="nav-link active" href="../research/" aria-current="page">
 <span class="menu-text">Research</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../teaching/index.html"> 
+    <a class="nav-link" href="../teaching/">
 <span class="menu-text">Teaching</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../talks/index.html"> 
+    <a class="nav-link" href="../talks/">
 <span class="menu-text">Talks</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../CV_Yoann_Pull.pdf"> 
+    <a class="nav-link" href="../CV_Yoann_Pull.pdf">
 <span class="menu-text">CV</span></a>
-  </li>  
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="../contact/index.html"> 
+    <a class="nav-link" href="../contact/">
 <span class="menu-text">Contact</span></a>
-  </li>  
+  </li>
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -304,7 +311,7 @@ cookieconsent.run({
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -318,52 +325,76 @@ cookieconsent.run({
 
 <div class="quarto-title-meta">
 
-    
-  
-    
+
+
+
   </div>
-  
+
 
 
 </header>
 
 
-<p>My research develops robust econometric, Bayesian, and sequential methods for credit-risk model validation, monitoring, and stress testing.</p>
+<p>How can we control the probability of a false rejection if we decide when to stop testing as the data arrive? I study this question in sequential inference. One application is the <a href="#e-calibration">validation of default probabilities</a> when the outcomes of earlier forecasts are still unknown.</p>
+<p>In financial econometrics, I study how shocks affect the <a href="../research/portfolio-impulse-responses/">mean and upper tail of portfolio default probabilities</a> and which scenarios could <a href="../research/reverse-stress-testing/">bring a bank to its capital threshold</a>.</p>
 <section id="publications" class="level2">
 <h2 data-anchor-id="publications">Publications</h2>
 <div class="featured">
-<span class="f-title">A Bayesian Approach to Probability of Default Model Calibration: Theoretical and Empirical Insights on the Jeffreys Test</span> <span class="authors">Christophe Hurlin and <span class="me">Yoann Pull</span></span> · <span class="venue">European Journal of Operational Research (published online, 2026)</span>
+<h3 class="f-title">
+<a href="jeffreys-test/">A Bayesian approach to probability default model calibration: Theoretical and empirical insights on the Jeffreys test</a>
+</h3>
+<span class="authors">Christophe Hurlin and <span class="me">Yoann Pull</span></span>
+<div class="venue">
+<em>European Journal of Operational Research</em> 336(2), 632–647 (2027) · Online 11 May 2026
+</div>
 <p class="summary">
-A Bayesian reappraisal of the Jeffreys test used by supervisors to validate probability-of-default calibration, with theoretical results and empirical evidence on when the test can be trusted for credit-risk model validation.
+We study the Jeffreys test for probability of default model validation in small samples, including rating grades with no defaults. We compare interval coverage and illustrate the diagnostics with corporate ratings and US mortgages.
 </p>
 <div class="links">
-<p><a href="https://doi.org/10.1016/j.ejor.2026.05.008" target="_blank" rel="noopener">Journal (EJOR)</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5291474" target="_blank" rel="noopener">SSRN</a></p>
+<p><a href="jeffreys-test/">Abstract and citation</a> <a href="https://doi.org/10.1016/j.ejor.2026.05.008">Journal</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5291474">SSRN</a> <a href="https://doi.org/10.5281/zenodo.19976131">Replication code</a></p>
 </div>
 </div>
 </section>
 <section id="working-papers" class="level2">
 <h2 data-anchor-id="working-papers">Working Papers</h2>
 <div class="entry">
-<span class="year">2026</span> <span class="title">Generalized Impulse Responses of Portfolio Default Probabilities: A Modular Framework with an Application to Geopolitical Risk</span> <span class="authors">Guillaume Flament, Christophe Hurlin, Quentin Lajaunie and <span class="me">Yoann Pull</span></span>
-<div>
-<span class="meta">Revise and resubmit, <em>Journal of Applied Econometrics</em></span>
+<span class="year">2026</span>
+<h3 class="title">
+<a href="portfolio-impulse-responses/">Generalized Impulse Responses of Portfolio Default Probabilities: A Modular Framework with an Application to Geopolitical Risk</a>
+</h3>
+<span class="authors">Guillaume Flament, Christophe Hurlin, Quentin Lajaunie and <span class="me">Yoann Pull</span></span>
+<div class="meta">
+Revise and resubmit, <em>Journal of Applied Econometrics</em>
 </div>
+<p class="summary">
+We derive closed-form impulse responses for a class of Gaussian probit models. In our US application, the response of the 99th percentile of portfolio default probabilities to a geopolitical shock is about 50% larger than the response of the mean.
+</p>
 <div class="links">
-<p><a href="https://arxiv.org/abs/2608.04469" target="_blank" rel="noopener">arXiv</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7106918" target="_blank" rel="noopener">SSRN</a></p>
+<p><a href="portfolio-impulse-responses/">Abstract and citation</a> <a href="https://arxiv.org/abs/2608.04469">arXiv</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7106918">SSRN</a> <a href="https://doi.org/10.5281/zenodo.21797928">Data and code</a> <a href="https://doi.org/10.5281/zenodo.21796549">Supplement</a></p>
 </div>
 </div>
 <div class="entry">
-<span class="year">2026</span> <span class="title">Reverse Stress Testing Geopolitical Risk in Corporate Credit Portfolios: A Formal and Operational Framework</span> <span class="authors">Christophe Hurlin, Quentin Lajaunie and <span class="me">Yoann Pull</span></span>
+<span class="year">2026</span>
+<h3 class="title">
+<a href="reverse-stress-testing/">Reverse Stress Testing Geopolitical Risk in Corporate Credit Portfolios: A Formal and Operational Framework</a>
+</h3>
+<span class="authors">Christophe Hurlin, Quentin Lajaunie and <span class="me">Yoann Pull</span></span>
+<p class="summary">
+Which shocks would bring a bank’s capital ratio down to a given threshold? We identify the most likely scenario under a reference distribution and study how other plausible combinations of shocks could lead to the same breach.
+</p>
 <div class="links">
-<p><a href="https://arxiv.org/abs/2601.03983" target="_blank" rel="noopener">arXiv</a></p>
+<p><a href="reverse-stress-testing/">Abstract and citation</a> <a href="https://arxiv.org/abs/2601.03983">arXiv</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6029316">SSRN</a></p>
 </div>
 </div>
 </section>
 <section id="work-in-progress" class="level2">
 <h2 data-anchor-id="work-in-progress">Work in Progress</h2>
 <div id="e-calibration" class="entry">
-<p><span class="title">E-calibration: Anytime-Valid Monitoring of Probability of Default Model Calibration</span> <span class="authors"><span class="me">Yoann Pull</span></span></p>
-<p>The paper develops e-value methods for sequentially testing whether forecast default probabilities are too low, accounting for the delay between forecasts and observed outcomes.</p>
+<h3 class="title">
+E-calibration: Anytime-Valid Monitoring of Probability of Default Model Calibration
+</h3>
+<p><span class="authors"><span class="me">Yoann Pull</span></span></p>
+<p>I study how to use e-values to test sequentially whether forecast default probabilities are too low, accounting for the delay between forecasts and observed outcomes.</p>
 </div>
 
 
@@ -387,7 +418,7 @@ A Bayesian reappraisal of the Jeffreys test used by supervisors to validate prob
     setColorSchemeToggle(hasAlternateSentinel())
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
-        if (clz.startsWith('code-annotation-')) {                     
+        if (clz.startsWith('code-annotation-')) {
           return true;
         }
       }
@@ -407,11 +438,11 @@ A Bayesian reappraisal of the Jeffreys test used by supervisors to validate prob
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
         button.setAttribute("data-bs-title", "Copied!");
-        tooltip = new bootstrap.Tooltip(button, 
-          { trigger: "manual", 
+        tooltip = new bootstrap.Tooltip(button,
+          { trigger: "manual",
             customClass: "code-copy-button-tooltip",
             offset: [0, -8]});
-        tooltip.show();    
+        tooltip.show();
       }
       setTimeout(function() {
         if (tooltip) {
@@ -449,7 +480,7 @@ A Bayesian reappraisal of the Jeffreys test used by supervisors to validate prob
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/yoannpull\.github\.io\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -493,7 +524,7 @@ A Bayesian reappraisal of the Jeffreys test used by supervisors to validate prob
       if (onUntriggerFn) {
         config.onUntrigger = onUntriggerFn;
       }
-      window.tippy(el, config); 
+      window.tippy(el, config);
     }
     const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
     for (var i=0; i<noterefs.length; i++) {
@@ -568,7 +599,7 @@ A Bayesian reappraisal of the Jeffreys test used by supervisors to validate prob
       tippyHover(xref, undefined, function(instance) {
         instance.disable();
         let url = xref.getAttribute('href');
-        let hash = undefined; 
+        let hash = undefined;
         if (url.startsWith('#')) {
           hash = url;
         } else {
@@ -596,7 +627,7 @@ A Bayesian reappraisal of the Jeffreys test used by supervisors to validate prob
               if (note !== null) {
                 const html = processXRef(id, note);
                 instance.setContent(html);
-              } 
+              }
             }).finally(() => {
               instance.enable();
               instance.show();
@@ -620,7 +651,7 @@ A Bayesian reappraisal of the Jeffreys test used by supervisors to validate prob
               }
               const html = processXRef(null, note);
               instance.setContent(html);
-            } 
+            }
           }).finally(() => {
             instance.enable();
             instance.show();
@@ -660,7 +691,7 @@ A Bayesian reappraisal of the Jeffreys test used by supervisors to validate prob
               height = bottom - top;
             }
             if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
+              // cook up a div (if necessary) and position it
               let div = window.document.getElementById("code-annotation-line-highlight");
               if (div === null) {
                 div = window.document.createElement("div");
@@ -786,7 +817,7 @@ A Bayesian reappraisal of the Jeffreys test used by supervisors to validate prob
   <div class="nav-footer">
     <div class="nav-footer-left">
 <p>© 2026 Yoann Pull</p>
-</div>   
+</div>
     <div class="nav-footer-center">
 
 <div class="cookie-consent-footer"><a href="#" id="open_preferences_center">Cookie Preferences</a></div></div>
@@ -796,22 +827,22 @@ A Bayesian reappraisal of the Jeffreys test used by supervisors to validate prob
     <a class="nav-link" href="https://scholar.google.com/citations?user=lmJQgZsAAAAJ&amp;hl=en">
 <p>Scholar</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="https://github.com/YoannPull">
 <p>GitHub</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
     <a class="nav-link" href="https://www.linkedin.com/in/yoann-pull/">
 <p>LinkedIn</p>
 </a>
-  </li>  
+  </li>
     <li class="nav-item">
-    <a class="nav-link" href="../contact/index.html">
+    <a class="nav-link" href="../contact/">
 <p>Contact</p>
 </a>
-  </li>  
+  </li>
 </ul>
     </div>
   </div>

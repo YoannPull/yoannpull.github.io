@@ -1,5 +1,6 @@
 ---
 title: "Talks & Seminars"
+description-meta: "Yoann Pull’s talks on credit risk, geopolitical shocks and stress testing, including SoFiE, the Financial Risks International Forum and the ESRB workshop."
 page-layout: article
 ---
 
@@ -7,39 +8,50 @@ Selected conference presentations and seminars.
 
 ::: {.entry}
 <span class="year">October 2026</span>
-<span class="title">ESRB Annual Stress Test Workshop <span class="badge-soft">Invited</span></span>
+<h2 class="title">ESRB Annual Stress Test Workshop <span class="badge-soft">Invited</span></h2>
 <div><span class="venue">European Systemic Risk Board, hosted by the National Bank of Poland — Kraków, Poland</span></div>
 <div class="links">
+  <a href="../research/reverse-stress-testing/">Reverse stress testing geopolitical risk in corporate credit portfolios</a>
   <a href="https://arxiv.org/abs/2601.03983" target="_blank" rel="noopener">Paper (arXiv)</a>
 </div>
 :::
 
-::: {.entry}
+::: {#sofie-2026 .entry}
 <span class="year">June 2026</span>
-<span class="title">18th Annual Society for Financial Econometrics (SoFiE) Conference</span>
+<h2 class="title">18th Annual Society for Financial Econometrics (SoFiE) Conference</h2>
 <div><span class="venue">University of Macau — Macau, China</span></div>
+<p>Stress Testing Credit Portfolios under Geopolitical Risk</p>
+<div class="links">
+  <a href="https://fba.um.edu.mo/wp-content/uploads/2026/05/SoFiE2026_Program-21052026-final.pdf#page=9">Programme, session 28</a>
+  <a href="../research/portfolio-impulse-responses/">Related research</a>
+</div>
 :::
 
-::: {.entry}
+::: {#frif-2026 .entry}
 <span class="year">March 2026</span>
-<span class="title">19th Financial Risks International Forum</span>
+<h2 class="title">19th Financial Risks International Forum</h2>
 <div><span class="venue">Institut Louis Bachelier — Paris, France</span></div>
+<p>Stress Testing Credit Portfolios under Geopolitical Risk</p>
+<div class="links">
+  <a href="https://callforpapers.institutlouisbachelier.org/Papers/ff0ab1c9-30ac-46c0-badf-831b8031315d.pdf">Conference paper</a>
+  <a href="../research/portfolio-impulse-responses/">Related research</a>
+</div>
 :::
 
 ::: {.entry}
 <span class="year">November 2025</span>
-<span class="title">Research Seminar</span>
+<h2 class="title">Research Seminar</h2>
 <div><span class="venue">Laboratoire d'Économie d'Orléans, University of Orléans — Orléans, France</span></div>
 :::
 
 ::: {.entry}
 <span class="year">June 2025</span>
-<span class="title">QFFE 2025 — Quantitative Finance and Financial Econometrics</span>
+<h2 class="title">QFFE 2025 — Quantitative Finance and Financial Econometrics</h2>
 <div><span class="venue">Aix-Marseille School of Economics — Marseille, France</span></div>
 :::
 
 ::: {.entry}
 <span class="year">December 2024</span>
-<span class="title">ARAE — Association for Research in Applied Econometrics</span>
+<h2 class="title">ARAE — Association for Research in Applied Econometrics</h2>
 <div><span class="venue">Université Paris Dauphine-PSL — Paris, France</span></div>
 :::

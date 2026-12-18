@@ -9,7 +9,7 @@
 :root {
   --bg:     #fcfbf8;
   --ink:    #1d1c1a;
-  --muted:  #74706a;
+  --muted:  #6d6963;
   --rule:   #e6e2da;
   --accent: #6e2433;   /* burgundy */
   --measure: 680px;
@@ -36,6 +36,16 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 a { color: var(--accent); text-decoration: none; }
+#quarto-document-content :not(.links) > p a,
+#quarto-document-content li a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
 a:hover {
   color: var(--accent);
   text-decoration: underline;
@@ -130,7 +140,7 @@ body.quarto-dark .navbar-toggler-icon { filter: invert(1); }
 
 /* Section labels: small caps instead of underlined headings */
 .label,
-#quarto-document-content h2 {
+#quarto-document-content h2:not(.title) {
   font-family: var(--sans);
   font-size: 12px;
   font-weight: 600;
@@ -158,17 +168,18 @@ body.quarto-dark .navbar-toggler-icon { filter: invert(1); }
 }
 .home .role { color: var(--muted); font-size: 15.5px; margin: 4px 0 0; line-height: 1.4; }
 
-.links p { font-size: 14.5px; margin-top: 20px; }
-.links a + a::before {
-  content: "·";
-  color: var(--muted);
-  margin: 0 9px;
-  display: inline-block;
-  text-decoration: none;
+.links p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 18px;
+  font-size: 15px;
+  margin-top: 20px;
 }
+.links a { padding: 2px 0; }
 
 .hsec { margin-top: 56px; }
-.hsec .label { margin-top: 0; }
+#quarto-document-content .hsec > h2.label { margin-top: 0; }
 
 .paper { margin: 0 0 24px; }
 .paper p { margin: 0; font-size: 16px; }
@@ -181,8 +192,7 @@ body.quarto-dark .navbar-toggler-icon { filter: invert(1); }
   line-height: 1.35;
   color: var(--ink);
 }
-.paper p:has(.ptitle) { margin-bottom: 4px; }
-.ptitle a:hover { color: var(--accent); text-decoration: none; }
+.paper .ptitle { margin: 0 0 6px; padding: 0; }
 a.all { font-size: 14.5px; }
 
 .news-list .item > p {
@@ -219,7 +229,11 @@ a.all { font-size: 14.5px; }
   line-height: 1.35;
   color: var(--ink);
   margin: 0 0 3px;
+  padding: 0;
+  border: 0;
 }
+.entry .title a, .featured .f-title a { color: inherit; }
+.ptitle a:hover, .entry .title a:hover, .featured .f-title a:hover { color: var(--accent); }
 .entry .year {
   float: right;
   margin-left: 16px;
@@ -233,19 +247,45 @@ a.all { font-size: 14.5px; }
 .featured .authors .me { color: var(--ink); }
 .entry .venue,
 .featured .venue { color: var(--muted); font-size: 15.5px; font-style: normal; }
-.entry .meta,
-.featured .summary { display: block; color: var(--muted); font-size: 15.5px; margin-top: 2px; }
-.featured .summary { margin: 6px 0 0; }
-.entry p { font-size: 16px; margin: 6px 0 0; }
+.entry .meta { display: block; color: var(--muted); font-size: 15.5px; margin-top: 2px; }
+.entry p, .featured .summary { font-size: 16px; margin: 6px 0 0; }
 
-.entry .links,
-.featured .links { margin-top: 4px; font-size: 14.5px; }
-.entry .links a + a::before,
-.featured .links a + a::before {
-  content: "·";
+.entry .links p, .featured .links p { margin: 5px 0 0; font-size: 15px; }
+
+/* ---- Individual papers --------------------------------------------------- */
+.paper-page #title-block-header { margin-bottom: 16px; }
+.paper-page #title-block-header .title {
+  font-size: clamp(24px, 4.8vw, 30px);
+  line-height: 1.23;
+  text-wrap: balance;
+}
+.paper-authors { margin-bottom: 4px; }
+.paper-status, .paper-keywords {
   color: var(--muted);
-  margin: 0 9px;
-  display: inline-block;
+  font-size: 15.5px;
+  line-height: 1.5;
+}
+.paper-links p { margin: 8px 0 0; }
+.paper-question {
+  font: 400 20px/1.45 var(--serif);
+  margin: 30px 0 0;
+  padding-top: 26px;
+  border-top: 1px solid var(--rule);
+}
+.paper-page #quarto-document-content h2:not(.title) { margin: 32px 0 12px; }
+.paper-keywords { display: block; margin-top: 20px; }
+#related-research p { margin-bottom: 6px; }
+.paper-page #quarto-appendix {
+  margin-top: 32px;
+  padding-top: 0;
+  border-top: 1px solid var(--rule);
+  overflow-wrap: anywhere;
+}
+.paper-page #quarto-appendix pre code {
+  font-size: 13px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
 .badge-soft {

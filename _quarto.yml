@@ -1,12 +1,18 @@
 project:
   type: website
   output-dir: docs
+  post-render: _scripts/metadata.py
   resources:
     - CV_Yoann_Pull.pdf
+    - googled890e7ecc6c003d5.html
+    - mywebsite/index.html
+    - 404.html
 
 website:
   title: "Yoann Pull"
-  description: "PhD candidate in Economics — financial econometrics, credit risk, statistical inference."
+  site-url: https://yoannpull.github.io/
+  description: "Yoann Pull studies sequential inference, hypothesis testing and financial risk at the University of Orléans and Square Management."
+  open-graph: true
   favicon: favicon.png
   search: false
   cookie-consent:
@@ -52,6 +58,7 @@ website:
 
 format:
   html:
+    canonical-url: true
     theme:
       light: cosmo
       dark: darkly

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Page not found – Yoann Pull</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script>
+    // GitHub Pages has no server-side redirects. Recover only the two PDF
+    // paths distributed in the 2026 CV, without duplicating 15 MB of slides.
+    const oldFiles = [
+      "/teaching/courses/SVM_Course_en.pdf",
+      "/teaching/slides/Master%20ESA%202025%20-%20Interpretable%20Machine%20Learning.pdf"
+    ];
+    const file = oldFiles.find(path => location.pathname === "/mywebsite" + path);
+    if (file) location.replace(file + location.search + location.hash);
+  </script>
+</head>
+<body>
+  <main id="quarto-document-content">
+    <h1>Page not found</h1>
+    <p>For lecture notes and slides, see <a href="/teaching/">Teaching</a>.</p>
+    <p><a href="/">Yoann Pull</a> · <a href="/research/">Research</a> · <a href="/contact/">Contact</a></p>
+  </main>
+</body>
+</html>

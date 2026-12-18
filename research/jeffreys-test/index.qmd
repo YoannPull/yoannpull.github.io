@@ -1,0 +1,46 @@
+---
+title: "A Bayesian approach to probability default model calibration: Theoretical and empirical insights on the Jeffreys test"
+description-meta: "Christophe Hurlin and Yoann Pull study the Jeffreys test for validating probabilities of default in rating grades with few or no defaults."
+keywords: "Jeffreys test, probability of default, calibration, Bayesian inference, low-default portfolios"
+google-scholar: true
+citation:
+  type: article-journal
+  id: hurlinPull2027jeffreys
+  issued: 2027
+  available-date: "2026-05-11"
+  container-title: European Journal of Operational Research
+  volume: 336
+  issue: 2
+  page: "632-647"
+  doi: 10.1016/j.ejor.2026.05.008
+  url: https://doi.org/10.1016/j.ejor.2026.05.008
+  author: ["Christophe Hurlin", "Yoann Pull"]
+page-layout: article
+body-classes: paper-page
+template-partials: [../../_templates/title-block.html]
+---
+
+::: {.paper-byline}
+<p class="paper-authors">Christophe Hurlin and Yoann Pull</p>
+<p class="paper-status"><em>European Journal of Operational Research</em> 336(2), 632–647 (2027) · Published online 11 May 2026</p>
+:::
+
+::: {.paper-links .links}
+[Journal article](https://doi.org/10.1016/j.ejor.2026.05.008) [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5291474) [HAL](https://hal.science/hal-05674258) [Replication code on Zenodo](https://doi.org/10.5281/zenodo.19976131)
+:::
+
+<p class="paper-question">What can a bank infer about the probability of default it assigned to a rating grade if no borrower in that grade defaults?</p>
+
+## Abstract {#abstract}
+
+We study how to assess the calibration of a probability of default (PD) using the number of defaults subsequently observed in a rating grade. Under a binomial model, the Jeffreys prior yields a beta posterior for the unknown PD. We show how to use this distribution to construct credible intervals and interpret the one-sided Jeffreys *p*-value as a measure of how conservative the assigned PD is.
+
+We compare the coverage and length of Jeffreys, Wald and Clopper–Pearson intervals in finite samples. In our simulations with rare defaults, Jeffreys intervals are more stable than the normal approximation and generally less conservative than exact Clopper–Pearson intervals. We also examine how the diagnostics behave when defaults cluster or the underlying PD changes over time. We illustrate these differences using corporate rating histories from Standard & Poor’s and successive vintages of US mortgages from Freddie Mac.
+
+[**Keywords** · {{< meta keywords >}}]{.paper-keywords}
+
+## Related research {#related-research}
+
+[How portfolio default probabilities respond to geopolitical shocks](../portfolio-impulse-responses/index.qmd)
+
+[All research](../index.qmd)

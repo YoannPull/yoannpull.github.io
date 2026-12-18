@@ -1,0 +1,42 @@
+---
+title: "Generalized Impulse Responses of Portfolio Default Probabilities: A Modular Framework with an Application to Geopolitical Risk"
+description-meta: "Guillaume Flament, Christophe Hurlin, Quentin Lajaunie and Yoann Pull derive how shocks affect the mean and upper tail of portfolio default probabilities."
+keywords: "generalized impulse responses, probit models, tail risk, credit stress testing, geopolitical risk"
+google-scholar: true
+citation:
+  type: manuscript
+  id: flamentEtAl2026impulse
+  issued: "2026-08-05"
+  url: https://arxiv.org/abs/2608.04469
+  author: ["Guillaume Flament", "Christophe Hurlin", "Quentin Lajaunie", "Yoann Pull"]
+page-layout: article
+body-classes: paper-page
+template-partials: [../../_templates/title-block.html]
+---
+
+::: {.paper-byline}
+<p class="paper-authors">Guillaume Flament, Christophe Hurlin, Quentin Lajaunie and Yoann Pull</p>
+<p class="paper-status">Working paper · Revise and resubmit, <em>Journal of Applied Econometrics</em> · Submitted to arXiv 5 August 2026</p>
+:::
+
+::: {.paper-links .links}
+[arXiv](https://arxiv.org/abs/2608.04469) [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7106918) [Data and code on Zenodo](https://doi.org/10.5281/zenodo.21797928) [Supplement on Zenodo](https://doi.org/10.5281/zenodo.21796549)
+:::
+
+<p class="paper-question">How much does a geopolitical shock raise a portfolio’s default probability on average and in the upper tail?</p>
+
+## Abstract {#abstract}
+
+Stress tests often evaluate a credit risk model along a single projected path for the economy. When the model is nonlinear, the default probability along the mean path can differ from the mean default probability across paths. We derive closed-form generalized impulse responses for the mean, quantiles and expected shortfall of a portfolio’s probability of default. The results apply whenever a probit function maps a conditionally Gaussian factor into a probability.
+
+In our US application, we use a Bayesian vector autoregression to model macroeconomic and financial conditions and link them to the credit factor in the Merton–Vasicek model. Using US bank loan delinquencies as a proxy for defaults, we estimate that the responses peak three quarters after a one-standard-deviation shock to geopolitical risk. At that horizon, the posterior median response is 0.033 percentage points for the mean and 0.050 percentage points for the 99th percentile.
+
+[**Keywords** · {{< meta keywords >}}]{.paper-keywords}
+
+## Related research {#related-research}
+
+[Reverse stress testing geopolitical risk in corporate credit portfolios](../reverse-stress-testing/index.qmd)
+
+[The Jeffreys test for probability of default calibration](../jeffreys-test/index.qmd)
+
+[All research](../index.qmd)

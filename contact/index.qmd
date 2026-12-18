@@ -1,5 +1,6 @@
 ---
 title: "Contact"
+description-meta: "Contact Yoann Pull for research and collaboration. Find his CV, Google Scholar profile, ORCID, GitHub and LinkedIn."
 page-layout: article
 ---
 
@@ -9,6 +10,7 @@ If you'd like to reach out about research, collaborations, or supervision, feel 
 - **LinkedIn** — [Yoann Pull](https://www.linkedin.com/in/yoann-pull/){target="_blank" rel="noopener"}
 - **GitHub** — [YoannPull](https://github.com/YoannPull){target="_blank" rel="noopener"}
 - **Google Scholar** — [Yoann Pull](https://scholar.google.com/citations?user=lmJQgZsAAAAJ&hl=en){target="_blank" rel="noopener"}
+- **ORCID** — [0009-0003-4066-5066](https://orcid.org/0009-0003-4066-5066)
 - **CV** — [Download (PDF)](../CV_Yoann_Pull.pdf){target="_blank" rel="noopener"}
 
-*Based in Paris, France · Visiting Student Researcher, Department of Statistics, Stanford University, Fall 2026.*
+*Based in Paris, France.*
