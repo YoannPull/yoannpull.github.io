@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://yoannpull.github.io/</loc>
-    <lastmod>2026-12-18T18:30:20.763Z</lastmod>
+    <lastmod>2026-12-23T15:12:07.913Z</lastmod>
   </url>
   <url>
     <loc>https://yoannpull.github.io/about/</loc>
-    <lastmod>2026-12-18T18:39:36.288Z</lastmod>
+    <lastmod>2026-12-23T15:11:32.498Z</lastmod>
   </url>
   <url>
     <loc>https://yoannpull.github.io/contact/</loc>
@@ -14,7 +14,11 @@
   </url>
   <url>
     <loc>https://yoannpull.github.io/research/</loc>
-    <lastmod>2026-12-18T18:32:16.501Z</lastmod>
+    <lastmod>2026-12-23T15:12:07.913Z</lastmod>
+  </url>
+  <url>
+    <loc>https://yoannpull.github.io/research/gaffke-universal-inference/</loc>
+    <lastmod>2026-12-23T15:12:07.913Z</lastmod>
   </url>
   <url>
     <loc>https://yoannpull.github.io/research/jeffreys-test/</loc>

@@ -11,7 +11,7 @@ project:
 website:
   title: "Yoann Pull"
   site-url: https://yoannpull.github.io/
-  description: "Yoann Pull studies sequential inference, hypothesis testing and financial risk at the University of Orléans and Square Management."
+  description: "Yoann Pull studies sequential and universal inference, hypothesis testing and financial risk at the University of Orléans and Square Management."
   open-graph: true
   favicon: favicon.png
   search: false

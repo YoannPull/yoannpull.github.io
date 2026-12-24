@@ -8,7 +8,7 @@ I am a PhD candidate in Economics at the [Laboratoire d'Économie d'Orléans (LE
 
 Through the French CIFRE programme, I am also a research scientist at [Square Management](https://www.square-management.com/). At Square Research Center, I work with [STORM](https://squaremanagement-storm.com/en/), a quantitative research collective focused on credit, climate and macro-financial risk.
 
-In fall 2026, I was a [Visiting Student Researcher](https://profiles.stanford.edu/yoann-pull) in the Department of Statistics at Stanford University. I worked on sequential and anytime-valid inference, hosted by [Aaditya Ramdas](https://web.stanford.edu/~aramdas/).
+In fall 2026, I was a [Visiting Student Researcher](https://profiles.stanford.edu/yoann-pull) in the Department of Statistics at Stanford University, hosted by [Aaditya Ramdas](https://web.stanford.edu/~aramdas/). During my visit, we completed our paper on the [Gaffke likelihood ratio test and universal inference](../research/gaffke-universal-inference/index.qmd).
 
 ## Research interests
 

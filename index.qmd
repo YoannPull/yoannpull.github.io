@@ -1,6 +1,6 @@
 ---
 pagetitle: "Statistical inference and financial econometrics"
-description-meta: "Yoann Pull studies sequential inference, hypothesis testing and financial risk at the University of Orléans and Square Management."
+description-meta: "Yoann Pull studies sequential and universal inference, hypothesis testing and financial risk at the University of Orléans and Square Management."
 page-layout: article
 ---
 
@@ -15,7 +15,7 @@ page-layout: article
 </header>
 :::
 
-My research lies at the intersection of mathematical statistics and financial econometrics. I study [sequential hypothesis testing](research/index.qmd#e-calibration), particularly when outcomes are observed with a delay. My interests include anytime-valid inference, e-values, e-processes and universal inference.
+My research lies at the intersection of mathematical statistics and financial econometrics. I study [sequential hypothesis testing](research/index.qmd#e-calibration), particularly when outcomes are observed with a delay. I also work on [universal inference](research/gaffke-universal-inference/index.qmd), anytime-valid inference, e-values and e-processes.
 
 In financial risk management, I study how to assess default probabilities when few defaults are observed and how geopolitical shocks affect the distribution of credit risk.
 
@@ -27,6 +27,14 @@ I am a PhD candidate at the [Laboratoire d'Économie d'Orléans](https://www.leo
 
 ::: {.hsec}
 <h2 class="label">Selected research</h2>
+
+::: {.paper}
+<h3 class="ptitle"><a href="research/gaffke-universal-inference/">Gaffke likelihood ratio test and universal inference</a></h3>
+
+How can we test a hypothesis when the alternative is estimated from data? For the same data split and fitted density, our test is at least as powerful as split universal inference. It can be strictly more powerful even with only two held-out observations.
+
+[With Aaditya Ramdas · [Working paper](https://arxiv.org/abs/2612.37368) · 2026]{.meta}
+:::
 
 ::: {.paper}
 <h3 class="ptitle"><a href="research/jeffreys-test/">A Bayesian approach to probability default model calibration: Theoretical and empirical insights on the Jeffreys test</a></h3>
@@ -51,6 +59,9 @@ How does a shock affect the upper tail of default risk? For a class of Gaussian 
 <h2 class="label">News</h2>
 
 ::: {.news-list}
+::: {.item}
+[Dec 2026]{.d} [My paper with Aaditya Ramdas on the [Gaffke likelihood ratio test and universal inference](https://arxiv.org/abs/2612.37368) is now on arXiv.]{.t}
+:::
 ::: {.item}
 [Oct 2026]{.d} [Invited to present our work on [reverse stress testing of geopolitical risk](research/reverse-stress-testing/index.qmd) at the ESRB Annual Stress Test Workshop, hosted by the National Bank of Poland in Kraków.]{.t}
 :::

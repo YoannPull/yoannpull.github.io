@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Research by Yoann Pull on sequential inference, Bayesian calibration of default probabilities, portfolio impulse responses and reverse stress testing.">
+<meta name="description" content="Research by Yoann Pull on likelihood ratio tests, universal and sequential inference, probability of default calibration and credit stress testing.">
 
 <title>Research – Yoann Pull</title>
 <style>
@@ -92,7 +92,7 @@ cookieconsent.run({
 <meta property="og:title" content="Research – Yoann Pull">
 <meta property="og:site_name" content="Yoann Pull">
 <link rel="canonical" href="https://yoannpull.github.io/research/">
-<meta property="og:description" content="Research by Yoann Pull on sequential inference, Bayesian calibration of default probabilities, portfolio impulse responses and reverse stress testing.">
+<meta property="og:description" content="Research by Yoann Pull on likelihood ratio tests, universal and sequential inference, probability of default calibration and credit stress testing.">
 <meta property="og:url" content="https://yoannpull.github.io/research/">
 <meta property="og:type" content="website">
 </head>
@@ -335,7 +335,7 @@ cookieconsent.run({
 </header>
 
 
-<p>How can we control the probability of a false rejection if we decide when to stop testing as the data arrive? I study this question in sequential inference. One application is the <a href="#e-calibration">validation of default probabilities</a> when the outcomes of earlier forecasts are still unknown.</p>
+<p>I study hypothesis testing when the alternative is <a href="../research/gaffke-universal-inference/">estimated from data</a> and when the decision to stop testing depends on the observations. One application of sequential inference is the <a href="#e-calibration">validation of default probabilities</a> when the outcomes of earlier forecasts are still unknown.</p>
 <p>In financial econometrics, I study how shocks affect the <a href="../research/portfolio-impulse-responses/">mean and upper tail of portfolio default probabilities</a> and which scenarios could <a href="../research/reverse-stress-testing/">bring a bank to its capital threshold</a>.</p>
 <section id="publications" class="level2">
 <h2 data-anchor-id="publications">Publications</h2>
@@ -357,6 +357,19 @@ We study the Jeffreys test for probability of default model validation in small 
 </section>
 <section id="working-papers" class="level2">
 <h2 data-anchor-id="working-papers">Working Papers</h2>
+<div class="entry">
+<span class="year">2026</span>
+<h3 class="title">
+<a href="gaffke-universal-inference/">Gaffke likelihood ratio test and universal inference</a>
+</h3>
+<span class="authors"><span class="me">Yoann Pull</span> and Aaditya Ramdas</span>
+<p class="summary">
+We combine individual likelihood ratios using a test proposed by Gaffke for the mean of a nonnegative random variable. In universal inference, the resulting test is at least as powerful as split universal inference for the same split and fitted density. We show how to compute it for log-concave densities and how to bound its <em>p</em>-value for Gaussian mixtures with unrestricted variances.
+</p>
+<div class="links">
+<p><a href="gaffke-universal-inference/">Abstract and citation</a> <a href="https://arxiv.org/abs/2612.37368">arXiv</a> <a href="https://arxiv.org/pdf/2612.37368">PDF</a></p>
+</div>
+</div>
 <div class="entry">
 <span class="year">2026</span>
 <h3 class="title">

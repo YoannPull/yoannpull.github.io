@@ -1,0 +1,42 @@
+---
+title: "Gaffke likelihood ratio test and universal inference"
+description-meta: "Yoann Pull and Aaditya Ramdas introduce the Gaffke likelihood ratio test and show how it improves on split universal inference in finite samples."
+keywords: "Bahadur efficiency, e-value, likelihood ratio test, universal inference"
+google-scholar: true
+citation:
+  type: manuscript
+  id: pullRamdas2026gaffke
+  issued: "2026-12-22"
+  url: https://arxiv.org/abs/2612.37368
+  author: ["Yoann Pull", "Aaditya Ramdas"]
+page-layout: article
+body-classes: paper-page
+template-partials: [../../_templates/title-block.html]
+---
+
+::: {.paper-byline}
+<p class="paper-authors">Yoann Pull and Aaditya Ramdas</p>
+<p class="paper-status">Working paper · Submitted to arXiv 22 December 2026</p>
+:::
+
+::: {.paper-links .links}
+[arXiv:2612.37368](https://arxiv.org/abs/2612.37368) [PDF](https://arxiv.org/pdf/2612.37368) [HTML](https://arxiv.org/html/2612.37368v1)
+:::
+
+<p class="paper-question">How much power can a likelihood ratio test retain when the alternative is misspecified?</p>
+
+## Abstract {#abstract}
+
+We propose a likelihood ratio test that applies Gaffke’s test for the mean of a nonnegative random variable to the individual likelihood ratios. The test controls the probability of a false rejection for every distribution dominated by the null under which the likelihood ratio has expectation at most one. It attains the optimal Bahadur rate at each mixture of the null and the alternative with finite Kullback–Leibler divergence from the null, without knowing the mixing weight.
+
+In universal inference, we estimate the alternative density on a training sample. On an independent holdout, we test each null density against this estimate. For a given split and fitted density, the Gaffke procedure yields a *p*-value no larger than that of split universal inference. This can change the decision even with two observations in the holdout.
+
+Computing the *p*-value requires maximizing over the null. We reduce this problem to a finite-dimensional convex program for log-concave densities. For Gaussian mixtures with unrestricted variances, we derive an upper bound that allows us to reject in settings where split and subsampled universal inference never reject.
+
+[**Keywords** · {{< meta keywords >}}]{.paper-keywords}
+
+## Related research {#related-research}
+
+[Sequential tests of probability of default calibration](../index.qmd#e-calibration)
+
+[All research](../index.qmd)
