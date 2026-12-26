@@ -12,9 +12,9 @@ In fall 2026, I was a [Visiting Student Researcher](https://profiles.stanford.ed
 
 ## Research interests
 
-I am interested in hypothesis testing, particularly e-values, e-processes, sequential testing and universal inference. My aim is to develop the theory behind these methods and apply them to problems in financial econometrics.
+I am interested in hypothesis testing, particularly e-values, e-processes, sequential testing and universal inference. I am also interested in financial econometrics, especially model validation and forecast calibration, with current [applications to credit risk](../research/index.qmd).
 
-My current [applied research](../research/index.qmd) focuses on credit risk. Whenever possible, I start with a question that practitioners face. For example, how can a bank repeatedly test whether its model underestimates default risk while controlling the probability of a false alarm across all reviews?
+More generally, I enjoy working on statistical problems motivated by practical questions. I am particularly interested in developing the underlying theory and translating it into methods that practitioners can use.
 
 ::: {.links}
 [CV](../CV_Yoann_Pull.pdf) [ORCID](https://orcid.org/0009-0003-4066-5066) [Google Scholar](https://scholar.google.com/citations?user=lmJQgZsAAAAJ&hl=en) [GitHub](https://github.com/YoannPull) [LinkedIn](https://www.linkedin.com/in/yoann-pull/)

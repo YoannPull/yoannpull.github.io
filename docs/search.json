@@ -25,7 +25,7 @@
     "href": "about/index.html#research-interests",
     "title": "About",
     "section": "Research interests",
-    "text": "Research interests\nI am interested in hypothesis testing, particularly e-values, e-processes, sequential testing and universal inference. My aim is to develop the theory behind these methods and apply them to problems in financial econometrics.\nMy current applied research focuses on credit risk. Whenever possible, I start with a question that practitioners face. For example, how can a bank repeatedly test whether its model underestimates default risk while controlling the probability of a false alarm across all reviews?\n\nCV ORCID Google Scholar GitHub LinkedIn"
+    "text": "Research interests\nI am interested in hypothesis testing, particularly e-values, e-processes, sequential testing and universal inference. I am also interested in financial econometrics, especially model validation and forecast calibration, with current applications to credit risk.\nMore generally, I enjoy working on statistical problems motivated by practical questions. I am particularly interested in developing the underlying theory and translating it into methods that practitioners can use.\n\nCV ORCID Google Scholar GitHub LinkedIn"
   },
   {
     "objectID": "about/index.html#outside-research",
@@ -109,7 +109,7 @@
     "href": "research/index.html",
     "title": "Research",
     "section": "",
-    "text": "I have worked on improving split universal inference. This method uses part of the data to fit an alternative model and the rest to test the null hypothesis against it. We combine individual likelihood ratios using Gaffke’s test. For the same split and fitted model, our p-value is never larger than that of split universal inference and can be strictly smaller.\nIn financial econometrics, I study how shocks affect the mean and upper tail of portfolio default probabilities and which scenarios could bring a bank to its capital threshold."
+    "text": "I have worked on improving universal inference, a method that allows for valid hypothesis testing in finite samples, even when classical asymptotic theory breaks down. We use Gaffke’s test to combine individual likelihood ratios. For the same data split and fitted model, our test is at least as powerful as the original procedure and can be strictly more powerful.\nIn financial econometrics, I study how shocks affect the mean and upper tail of portfolio default probabilities and which scenarios could bring a bank to its capital threshold."
   },
   {
     "objectID": "research/index.html#publications",

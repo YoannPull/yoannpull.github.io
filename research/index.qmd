@@ -4,7 +4,7 @@ description-meta: "Research by Yoann Pull on likelihood ratio tests, universal a
 page-layout: article
 ---
 
-I have worked on improving [split universal inference](gaffke-universal-inference/index.qmd). This method uses part of the data to fit an alternative model and the rest to test the null hypothesis against it. We combine individual likelihood ratios using Gaffke’s test. For the same split and fitted model, our *p*-value is never larger than that of split universal inference and can be strictly smaller.
+I have worked on improving [universal inference](gaffke-universal-inference/index.qmd), a method that allows for valid hypothesis testing in finite samples, even when classical asymptotic theory breaks down. We use Gaffke’s test to combine individual likelihood ratios. For the same data split and fitted model, our test is at least as powerful as the original procedure and can be strictly more powerful.
 
 In financial econometrics, I study how shocks affect the [mean and upper tail of portfolio default probabilities](portfolio-impulse-responses/index.qmd) and which scenarios could [bring a bank to its capital threshold](reverse-stress-testing/index.qmd).
 
