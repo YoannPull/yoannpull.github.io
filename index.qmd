@@ -17,7 +17,7 @@ page-layout: article
 
 My research lies at the intersection of mathematical statistics and financial econometrics. I study [sequential hypothesis testing](research/index.qmd#e-calibration), particularly when outcomes are observed with a delay. I also work on [universal inference](research/gaffke-universal-inference/index.qmd), anytime-valid inference, e-values and e-processes.
 
-In financial risk management, I study how to assess default probabilities when few defaults are observed and how geopolitical shocks affect the distribution of credit risk.
+My applied work focuses on credit risk. For example, I study how banks can [assess the accuracy of default probabilities](research/jeffreys-test/index.qmd) when they observe few or no defaults.
 
 I am a PhD candidate at the [Laboratoire d'Économie d'Orléans](https://www.leo-univ-orleans.fr/en/), supervised by [Christophe Hurlin](https://sites.google.com/view/christophe-hurlin/home), and a research scientist at [Square Management](https://www.square-management.com/). In fall 2026, I visited the [Department of Statistics at Stanford University](https://profiles.stanford.edu/yoann-pull) as a Visiting Student Researcher, hosted by [Aaditya Ramdas](https://web.stanford.edu/~aramdas/).
 

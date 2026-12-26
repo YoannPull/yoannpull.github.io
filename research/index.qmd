@@ -4,7 +4,7 @@ description-meta: "Research by Yoann Pull on likelihood ratio tests, universal a
 page-layout: article
 ---
 
-I study hypothesis testing when the alternative is [estimated from data](gaffke-universal-inference/index.qmd) and when the decision to stop testing depends on the observations. One application of sequential inference is the [validation of default probabilities](#e-calibration) when the outcomes of earlier forecasts are still unknown.
+I have worked on improving [split universal inference](gaffke-universal-inference/index.qmd). This method uses part of the data to fit an alternative model and the rest to test the null hypothesis against it. We combine individual likelihood ratios using Gaffke’s test. For the same split and fitted model, our *p*-value is never larger than that of split universal inference and can be strictly smaller.
 
 In financial econometrics, I study how shocks affect the [mean and upper tail of portfolio default probabilities](portfolio-impulse-responses/index.qmd) and which scenarios could [bring a bank to its capital threshold](reverse-stress-testing/index.qmd).
 

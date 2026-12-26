@@ -8,11 +8,13 @@ I am a PhD candidate in Economics at the [Laboratoire d'Économie d'Orléans (LE
 
 Through the French CIFRE programme, I am also a research scientist at [Square Management](https://www.square-management.com/). At Square Research Center, I work with [STORM](https://squaremanagement-storm.com/en/), a quantitative research collective focused on credit, climate and macro-financial risk.
 
-In fall 2026, I was a [Visiting Student Researcher](https://profiles.stanford.edu/yoann-pull) in the Department of Statistics at Stanford University, hosted by [Aaditya Ramdas](https://web.stanford.edu/~aramdas/). During my visit, we completed our paper on the [Gaffke likelihood ratio test and universal inference](../research/gaffke-universal-inference/index.qmd).
+In fall 2026, I was a [Visiting Student Researcher](https://profiles.stanford.edu/yoann-pull) in the Department of Statistics at Stanford University, hosted by [Aaditya Ramdas](https://web.stanford.edu/~aramdas/). During my visit, we completed a paper on the [Gaffke likelihood ratio test and universal inference](../research/gaffke-universal-inference/index.qmd).
 
 ## Research interests
 
-I am interested in hypothesis testing, particularly sequential inference, e-values, e-processes and universal inference. In financial econometrics, my [research](../research/index.qmd) concerns credit risk, model validation and stress testing. I also study how emerging risks, including geopolitical and climate-related shocks, propagate to credit portfolios.
+I am interested in hypothesis testing, particularly e-values, e-processes, sequential testing and universal inference. My aim is to develop the theory behind these methods and apply them to problems in financial econometrics.
+
+My current [applied research](../research/index.qmd) focuses on credit risk. Whenever possible, I start with a question that practitioners face. For example, how can a bank repeatedly test whether its model underestimates default risk while controlling the probability of a false alarm across all reviews?
 
 ::: {.links}
 [CV](../CV_Yoann_Pull.pdf) [ORCID](https://orcid.org/0009-0003-4066-5066) [Google Scholar](https://scholar.google.com/citations?user=lmJQgZsAAAAJ&hl=en) [GitHub](https://github.com/YoannPull) [LinkedIn](https://www.linkedin.com/in/yoann-pull/)
